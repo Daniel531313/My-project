@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Adetunbi -Web Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        :root {
+            --accent: #2d8f7a;
+            --muted: #6c757d;
+            --bg: #f8f9fa;
+            --card: #ffffff;
+            --max-width: 1100px;
+        }
+
+        body {
+            background: linear-gradient(180deg, var(--bg), #ffffff 40%);
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            color: #222;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container-lg {
+            max-width: var(--max-width);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 48px 0;
+        }
+
+        .profile-photo {
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(33, 33, 33, 0.12);
+            border: 4px solid rgba(255, 255, 255, 0.9);
+        }
+
+        /* Accent buttons */
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+            border: none;
+        }
+
+        .btn-accent:hover {
+            filter: brightness(0.95)
+        }
+
+        /* Sections */
+        section {
+            padding: 42px 0;
+        }
+
+        .section-title {
+            font-weight: 700;
+            letter-spacing: -0.2px;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        /* Services */
+        .service-card {
+            border: 0;
+            border-radius: 12px;
+            background: var(--card);
+            box-shadow: 0 6px 18px rgba(20, 20, 20, 0.06);
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 30px rgba(20, 20, 20, 0.08);
+        }
+
+        /* Projects grid */
+        .project-card {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            background: linear-gradient(180deg, #fff, #fbfbfb);
+        }
+
+        .project-thumb {
+            height: 160px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        footer {
+            padding: 30px 0;
+            color: var(--muted);
+        }
+
+        @media (max-width: 576px) {
+            .profile-photo {
+                width: 140px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container-lg">
+            <a class="navbar-brand fw-bold" href="#">Daniel Adetunbi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Content</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-3"><a class="btn btn-accent btn-sm" href="#contact">Get in touch</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container-lg">
+            <div class="row align-items-center g-4">
+                <div class="col-md-5 text-center text-md-start">
+                    <img src="./WhatsApp Image 2025-12-03 at 18.03.21_8c57e3c2.jpg" alt="Daniel Adetunbi"
+                        class="profile-photo mb-3">
+                </div>
+
+                <div class="col-md-7">
+                    <h1 class="display-6 fw-bold">Hi I'm <span style="color:var(--accent)">Daniel Adetunbi</span></h1>
+                    <p class="lead muted">Web developer focused on clean, responsive front-end development using HTML,
+                        CSS, Bootstrap and JavaScript. I build user-friendly sites that look great across devices.</p>
+
+                    <div class="mt-3">
+                        <a class="btn btn-accent me-2" href="#projects">View Projects</a>
+                        <a class="btn btn-outline-secondary" href="#contact">Contact Me</a>
+                    </div>
+
+                    <ul class="list-inline mt-4">
+                        <li class="list-inline-item"><strong>Phone:</strong> 07053131371</li>
+                        <li class="list-inline-item ms-3"><strong>Email:</strong> adetunbidaniel95@gmail.com</li>
+                        <li class="list-inline-item ms-3 muted"><strong>Location:</strong> Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container-lg">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="section-title">About Me</h3>
+                    <p class="muted">I’m a passionate and detail driven web developer who enjoys turning ideas into
+                        functional, beautiful web experiences. I specialize in front-end development with a focus on
+                        responsive layouts, accessibility and fast performance. I’m continuously learning new tools and
+                        improving my workflow.</p>
+
+                    <h6 class="mt-3">Skills</h6>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-light border">HTML</span>
+                        <span class="badge bg-light border">CSS</span>
+                        <span class="badge bg-light border">Bootstrap</span>
+                        <span class="badge bg-light border">JavaScript</span>
+                        <span class="badge bg-light border">Responsive Design</span>
+                        <span class="badge bg-light border">Git</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card p-3 service-card">
+                        <div class="d-flex align-items-center">
+                            <div>
+                                <h5 class="mb-1">Approach</h5>
+                                <p class="mb-0 muted">I prioritize clear structure, performance and mobile-first design.
+                                    I prefer code that is maintainable and easy for teams to build on.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-white">
+        <div class="container-lg">
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                    <h3 class="section-title">Services</h3>
+                    <p class="muted mb-0">What I can do for you</p>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="p-3 service-card h-100">
+                        <h5>Website Design & Development</h5>
+                        <p class="muted mb-0">Modern, responsive websites built with semantic HTML, clean CSS and
+                            Bootstrap.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="p-3 service-card h-100">
+                        <h5>Landing Pages</h5>
+                        <p class="muted mb-0">High-converting single pages optimized for speed and clarity.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="p-3 service-card h-100">
+                        <h5>Maintenance & Improvements</h5>
+                        <p class="muted mb-0">Bug fixes, updates, small feature work and performance improvements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS / CONTENT -->
+    <section id="projects">
+        <div class="container-lg">
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                    <h3 class="section-title">Content / Projects</h3>
+                    <p class="muted mb-0">Small projects and demos — ideal to show to clients or employers.</p>
+                </div>
+                <div>
+                    <a class="btn btn-outline-secondary btn-sm" href="#"
+                        onclick="alert('Replace with link to GitHub or live demo')">View more</a>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <img class="project-thumb" src="./imgi_2_photo-1522071820081-009f0129c71c.jpg"
+                            alt="project demo">
+                        <div class="p-3">
+                            <h6 class="mb-1">Responsive Landing Page</h6>
+                            <p class="muted mb-2 small">Static landing page using Bootstrap and custom CSS — perfect for
+                                product launches.</p>
+                            <a class="btn btn-sm btn-outline-secondary" href="#">View demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <img class="project-thumb" src="./imgi_3_photo-1515879218367-8466d910aaa4.jpg"
+                            alt="project demo 2">
+                        <div class="p-3">
+                            <h6 class="mb-1">Portfolio Website</h6>
+                            <p class="muted mb-2 small">A multi-section personal portfolio with contact form and project
+                                showcase.</p>
+                            <a class="btn btn-sm btn-outline-secondary" href="#">View repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <img class="project-thumb" src="./images.jpg" alt="project demo 3">
+                        <div class="p-3">
+                            <h6 class="mb-1">Mini Web App (Todo)</h6>
+                            <p class="muted mb-2 small">Simple JS web app demonstrating DOM manipulation and state
+                                management.</p>
+                            <a class="btn btn-sm btn-outline-secondary" href="#">Open</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="bg-white">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h3 class="section-title">Education</h3>
+                    <div class="mt-3">
+                        <h6 class="mb-1">Ladoke Akintola University of Technology (LAUTECH)</h6>
+                        <p class="muted mb-0">Bachelor’s Degree — Transport Management, Faculty of Management Sciences
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <h6 class="section-title">Goal</h6>
+                    <p class="muted mb-0">To become a full-stack developer, work on real-world projects, and build a
+                        strong portfolio that attracts opportunities globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container-lg">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <h3 class="section-title">Contact</h3>
+                    <p class="muted">Let's work together — available for freelance and remote jobs.</p>
+
+                    <ul class="list-unstyled">
+                        <li><strong>Phone:</strong> 07053131371</li>
+                        <li class="mt-1"><strong>Email:</strong> <a
+                                href="mailto:adetunbidaniel95@gmail.com">adetunbidaniel95@gmail.com</a></li>
+                        <li class="mt-1 muted"><strong>Location:</strong> Nigeria</li>
+                    </ul>
+
+                    <div class="mt-3">
+                        <a class="btn btn-accent" href="mailto:adetunbidaniel95@gmail.com">Email Me</a>
+                        <a class="btn btn-outline-secondary ms-2" href="#">Download CV</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card p-3 service-card">
+                        <h6>Quick message</h6>
+                        <form
+                            onsubmit="event.preventDefault(); alert('Thanks — your message would be sent (this is a demo).')">
+                            <div class="mb-2">
+                                <input class="form-control" placeholder="Your name" required>
+                            </div>
+                            <div class="mb-2">
+                                <input class="form-control" placeholder="Your email" type="email" required>
+                            </div>
+                            <div class="mb-2">
+                                <textarea class="form-control" rows="4" placeholder="Message" required></textarea>
+                            </div>
+                            <button class="btn btn-accent">Send message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white mt-5">
+        <div class="container-lg text-center">
+            <small>© <strong>Daniel Adetunbi</strong> — Web Developer • Built with HTML, CSS & Bootstrap.</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
